@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Organizer - Event Professional</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0d0020;
+            color: #ffffff;
+        }
+
+        header {
+            background: linear-gradient(90deg, #2d00f7, #8e2de2, #c79a13);
+            padding: 25px;
+            text-align: center;
+            font-size: 40px;
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+        }
+
+        nav a {
+            color: #c79a13;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(180deg, #12003a, #0d0020);
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            color: #8e2de2;
+            text-shadow: 0 0 15px #c79a13;
+        }
+
+        .hero p {
+            font-size: 22px;
+            max-width: 650px;
+            margin: auto;
+            color: #d7c6ff;
+        }
+
+        .btn-gold {
+            margin-top: 30px;
+            padding: 14px 28px;
+            background: #c79a13;
+            color: #0d0020;
+            font-weight: 700;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 36px;
+            color: #8e2de2;
+        }
+
+        .services, .pricing {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.07);
+            padding: 25px;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .card h3 {
+            color: #c79a13;
+            font-size: 24px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .contact-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.05);
+            margin-top: 50px;
+            color: #c79a13;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Aurora.jpeg" alt="Aurora Logo" style="height:140px; display:block; margin:auto;">
+</header>
+
+<nav>
+    <a href="#home">Beranda</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#paket">Paket Harga</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Aurora Organizer</h1>
+    <p>Partner terbaik Anda dalam mewujudkan acara pernikahan, corporate event, dan private party yang elegan, modern, dan penuh keindahan.</p>
+    <a href="#kontak" class="btn-gold">Hubungi Kami</a>
+</section>
+
+<section class="section" id="layanan">
+    <h2>Layanan Kami</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Wedding Organizer</h3>
+            <p>Pendampingan lengkap mulai dari konsep, dekorasi, hingga hari H.</p>
+        </div>
+
+        <div class="card">
+            <h3>Corporate Event</h3>
+            <p>Semi-formal hingga formal event untuk perusahaan Anda.</p>
+        </div>
+
+        <div class="card">
+            <h3>Birthday & Private Party</h3>
+            <p>Acara ulang tahun dan pesta privat yang intimate dan berkesan.</p>
+        </div>
+
+        <div class="card">
+            <h3>MC & Talent</h3>
+            <p>Penyedia MC dan talent profesional untuk berbagai kebutuhan acara.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="paket">
+    <h2>Paket Harga</h2>
+    <div class="pricing">
+        <div class="card">
+            <h3>Paket Basic</h3>
+            <p>Mulai dari Rp 1.500.000</p>
+            <p>• Konsultasi konsep<br>• Rundown acara<br>• Koordinator hari H</p>
+        </div>
+
+        <div class="card">
+            <h3>Paket Premium</h3>
+            <p>Mulai dari Rp 3.500.000</p>
+            <p>• Semua layanan Basic<br>• Dekorasi dasar<br>• Talent/MC</p>
+        </div>
+
+        <div class="card">
+            <h3>Paket Exclusive</h3>
+            <p>Mulai dari Rp 7.000.000</p>
+            <p>• Semua layanan Premium<br>• Dokumentasi foto/video<br>• Full dekorasi</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="galeri">
+    <h2>Galeri Acara</h2>
+    <div class="gallery">
+        <img src="https://source.unsplash.com/800x600/?wedding" alt="wedding" />
+        <img src="https://source.unsplash.com/800x600/?event" alt="event" />
+        <img src="https://source.unsplash.com/800x600/?party" alt="party" />
+        <img src="https://source.unsplash.com/800x600/?corporate" alt="corporate" />
+    </div>
+</section>
+
+<section class="section" id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>Aurora Organizer adalah penyedia layanan event organizer profesional yang berfokus pada estetika elegan dan pelayanan premium. Dengan kombinasi warna biru, ungu dan emas sebagai identitas, kami menciptakan pengalaman acara yang unforgettable.</p>
+</section>
+
+<section class="section" id="kontak">
+    <h2>Hubungi Kami</h2>
+    <div class="contact-box">
+        <p>Instagram: <b>@aurorago.id</b></p>
+        <p>WhatsApp: <b>+62 812 0000 0000</b></p>
+        <p>Email: <b>auroraorganizer@mail.com</b></p>
+        <a class="btn-gold" href="https://wa.me/6281200000000" target="_blank">Chat WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    © 2025 Aurora Organizer | Instagram: @aurorago.id
+</footer>
+
+</body>
+</html>
